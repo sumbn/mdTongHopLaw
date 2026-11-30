@@ -848,20 +848,29 @@ _(Ghi chú cuối: "Chốt vai trò không đổi trạng thái; LD-VD2 vẫn `[
 <!-- LC_SECTION_1_START -->
 
 - **Hồ sơ vụ việc liên kết:** Tranh chấp hợp đồng gia công phần mềm WixdomPlanet (ông Nguyễn Thành Tâm – Công ty Cổ phần Open Lab).
-- **Phiên bản Hồ sơ đã dùng làm nguồn:** [Chưa có thông tin]
+- **Phiên bản Hồ sơ đã dùng làm nguồn:** Nội dung `get_md_file` được đọc và đối chiếu ngày 30/11/2026; chưa có mã phiên bản riêng.
 - **Ngày làm việc hiện tại (người dùng nhập; xác nhận lại mỗi phiên, xem C.6):** [Chưa có thông tin]
 - **Loại vụ việc / Quan hệ pháp luật / Tội danh:** Dân sự – Hợp đồng / Tranh chấp hợp đồng gia công phần mềm, thỏa thuận thanh toán dịch vụ.
-- **Giai đoạn tố tụng hiện tại:** Đã có Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 đưa vụ án ra xét xử sơ thẩm; phiên tòa dự kiến mở lúc 08 giờ 30 phút ngày 10/12/2026 tại TAND Khu vực 1 – Đà Nẵng.
+- **Giai đoạn tố tụng hiện tại:** Đã có Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 đưa vụ án ra xét xử sơ thẩm; phiên tòa dự kiến mở công khai lúc 08 giờ 30 phút ngày 10/12/2026 tại Hội trường xét xử số 2, TAND Khu vực 1 – Đà Nẵng, địa chỉ 344A Lê Thanh Nghị, phường Hòa Cường, thành phố Đà Nẵng `[TA-04, PDF 1-2]`.
 - **Bên đang bảo vệ (Hệ quy chiếu Có lợi / Bất lợi):** Nguyên đơn – Ông Nguyễn Thành Tâm.
 - **Vai trò của người dùng:** [Chưa có thông tin]
 - **Hướng bảo vệ của Bên đang bảo vệ:** Bảo vệ quyền và lợi ích hợp pháp của Nguyên đơn – ông Nguyễn Thành Tâm; làm rõ phạm vi công việc, vai trò Techlead và quyền kiểm soát thực tế của ông Tâm đối với sản phẩm WixdomPlanet; chứng minh nguồn gốc khoản tiền công còn thiếu 197.000.000 đồng và nội dung cam kết thanh toán tại Biên bản thỏa thuận ngày 08/03/2023; xác định tình trạng thực hiện nghĩa vụ thanh toán của Open Lab; phản bác riêng yêu cầu hoàn trả 61.263.333 đồng và yêu cầu bồi thường thiệt hại 512.870.000 đồng của Bị đơn.
-- **Luận điểm của phía đối lập:** [Chưa có thông tin]
+- **Yêu cầu khởi kiện / số tiền theo đơn:**
+  1. Buộc Công ty Cổ phần Open Lab thanh toán 212.055.387 đồng tiền nợ gốc và lãi theo Biên bản thỏa thuận, tính từ ngày 08/03/2023 đến ngày 31/12/2023.
+  2. Buộc Công ty Cổ phần Open Lab tiếp tục thanh toán lãi phát sinh từ ngày 31/12/2023 đến ngày xét xử sơ thẩm với mức lãi suất 9,4%/năm. Đơn khởi kiện tạm tính khoản lãi này đến ngày 27/03/2024 là 4.983.301 đồng (03 tháng); tổng số tiền yêu cầu thanh toán ghi trong đơn là 217.038.689 đồng. `[ND-01, chưa xác định trang]`
+- **Luận điểm của phía đối lập:**
+  - **Về bản chất quan hệ và tiền công:** Open Lab trình bày ngày 30/04/2022 đã gửi ông Tâm dự thảo Hợp đồng dịch vụ, quy định tiền công khoán theo khối lượng hoàn thành hàng tháng; ông Tâm không ký gửi lại nhưng vẫn tham gia làm việc. Bị đơn mô tả quan hệ này là "lao động thời vụ" `[BD-01, tr.1-2; PDF 1-2]`.
+  - **Về nguồn gốc và điều kiện thanh toán 197.000.000 đồng:** Open Lab xác nhận hai bên ký Biên bản ngày 08/03/2023 với số tiền 197.000.000 đồng, nhưng cho rằng đây là tiền công còn lại của tháng 09, 10, 11/2022 và việc thanh toán phụ thuộc vào việc ông Tâm hoàn thiện sản phẩm, đáp ứng khối lượng và chất lượng công việc. Bị đơn cho rằng ông Tâm chậm tiến độ, sản phẩm chưa được nghiệm thu và chưa đưa vào sử dụng `[BD-02, tr.1-2; PDF 4-5]` `[BD-01, tr.3-4; PDF 3-4]`.
+  - **Về Token và các khoản đã thanh toán:** Open Lab trình bày ông Tâm đề nghị chuyển tiền công sang Token từ tháng 09/2022 và gửi email ngày 20/02/2023 xác nhận nhận Token thay tiền lương; Công văn số 2006/CV-OPENLAB lại trình bày việc chuyển sang cổ phần từ tháng 10/2022. Bị đơn cho rằng đã thanh toán 33.763.333 đồng cho các tháng 05–08/2022 và 25.000.000 đồng trong tháng 01/2023 là tiền công tháng 12/2022. Trên cơ sở đó, Bị đơn yêu cầu hoàn trả 58.763.333 đồng cùng 2.500.000 đồng tiền lãi, tổng cộng 61.263.333 đồng `[BD-01, tr.2, 4; PDF 2, 4]` `[BD-02, tr.1-3; PDF 4-6]`.
+  - **Về chất lượng, bàn giao và trách nhiệm đối với sản phẩm:** Open Lab trình bày ông Tâm không bàn giao sản phẩm hoàn chỉnh mà chỉ giao bản thử nghiệm có lỗi nghiêm trọng, bị khách hàng từ chối và không khắc phục dù được yêu cầu nhiều lần. Tại phiên hòa giải ngày 14/08/2024, Bị đơn tiếp tục cho rằng phần mềm không sử dụng được trên thực tế và ông Tâm không thực hiện sửa chữa, khắc phục `[BD-01, tr.3; PDF 3]` `[TA-01, tr.3; PDF 3]`.
+  - **Về yêu cầu bồi thường 512.870.000 đồng:** Open Lab yêu cầu ông Tâm chịu trách nhiệm đối với 232.870.000 đồng chi phí thuê Tekup phát triển lại phần mềm và 280.000.000 đồng tiền hoàn trả cho nhà đầu tư. Tại phiên hòa giải, Bị đơn yêu cầu ông Tâm liên đới cùng nhóm xây dựng sản phẩm bồi thường. Công văn số 2006/CV-OPENLAB ghi chi phí Tekup tại trang 3 là 250 triệu đồng nhưng tại trang 5 là 232.870.000 đồng `[BD-01, tr.3-5; PDF 3-5]` `[TA-01, tr.3; PDF 3]`. Cộng với yêu cầu hoàn trả 61.263.333 đồng, tổng hai yêu cầu phản tố là 574.133.333 đồng `[BD-02, tr.3; PDF 6]`.
+  - **Yêu cầu tố tụng khác:** Open Lab đề nghị Tòa án trưng cầu giám định độc lập chất lượng phần mềm và triệu tập ông Bùi Quang Dương làm người làm chứng `[BD-01, tr.5; PDF 5]`.
 - **Danh mục vấn đề cần chứng minh (khớp Hồ sơ MỤC 1; mỗi vấn đề tương ứng một tiểu mục 3.x ở MỤC 3; sau khi Danh mục đổi thì mỗi mục có hậu tố `(→ 3.x)` theo Vị trí 8e):**
   1. Giao kết và thực hiện thỏa thuận gia công phần mềm WixdomPlanet giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab.
   2. Hiệu lực, nội dung cam kết thanh toán 197.000.000 đồng và lãi suất 9,4%/năm tại Biên bản thỏa thuận ngày 08/03/2023.
   3. Nghĩa vụ thanh toán, vi phạm nghĩa vụ và cách tính tiền nợ gốc, tiền lãi phát sinh của Công ty Cổ phần Open Lab.
   4. Căn cứ đối với các yêu cầu phản tố của Công ty Cổ phần Open Lab về hoàn trả tiền công đã nhận và bồi thường thiệt hại.
-- **Mốc thời hạn tố tụng / thời hiệu liên quan:** Biên bản thỏa thuận xác định hạn cuối thanh toán là ngày 31/12/2023; Đơn khởi kiện tạm tính lãi đến ngày 27/03/2024. Thông báo của Tòa án ngày 10/11/2026 ấn định phiên hòa giải lúc 14 giờ ngày 16/11/2026. Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 ấn định phiên tòa sơ thẩm lúc 08 giờ 30 phút ngày 10/12/2026.
+- **Mốc thời hạn tố tụng / thời hiệu liên quan:** Biên bản thỏa thuận xác định hạn cuối thanh toán là ngày 31/12/2023; Đơn khởi kiện tạm tính lãi đến ngày 27/03/2024 `[ND-01, chưa xác định trang]`. Thông báo của Tòa án ngày 10/11/2026 ấn định phiên hòa giải lúc 14 giờ ngày 16/11/2026 `[TA-03, PDF 1]`. Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 ấn định phiên tòa sơ thẩm lúc 08 giờ 30 phút ngày 10/12/2026 `[TA-04, PDF 1-2]`.
 - **Sản phẩm văn bản dự kiến:** [Chưa có thông tin]
 - **Đối tượng nhận văn bản:** [Chưa có thông tin]
 - **Quy cách hành văn (do người dùng chọn):** [Chưa có thông tin]
@@ -917,27 +926,53 @@ _(Chức năng: mỗi luận điểm một thẻ, đặt ở vấn đề chính;
 
 <!-- LC_INSERT_LD_PROCEDURE_ABOVE -->
 
-### 3.1. Vấn đề 1: Giao kết và thực hiện thỏa thuận gia công phần mềm WixdomPlanet giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab
-
-- **[LD-01] [Sự kiện/Hành vi] [Chưa chốt vai trò]** Luận điểm: Việc xác định trách nhiệm của ông Nguyễn Thành Tâm đối với sản phẩm WixdomPlanet cần đặt trong phạm vi công việc Techlead, cơ chế giao nhiệm vụ và quyền kiểm tra, quyết định thực tế của các bên; không mặc nhiên đồng nhất chức danh Techlead với quyền quyết định toàn bộ yêu cầu và kết quả sản phẩm.
+- **[LD-09] [Chứng cứ] [Chưa chốt vai trò]** Luận điểm: Việc xử lý yêu cầu trưng cầu giám định, triệu tập người làm chứng và kết quả phiên hòa giải ngày 16/11/2026 cần được xác định từ tài liệu tố tụng chính thức trước khi đánh giá tình trạng giải quyết vụ án; không đồng nhất đề nghị của Bị đơn với quyết định đã được Tòa án chấp nhận hoặc thực hiện.
   - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
   - **Ý chính:**
-    - Y1: Theo lời trình bày của ông Tâm, ông được thuê làm Techlead, chủ yếu tham vấn, định hướng kỹ thuật và trực tiếp lập trình một số tính năng, không tự quyết định cuối cùng toàn bộ hướng phát triển sản phẩm.
-    - Y2: Các trao đổi được ghi nhận thể hiện ông Nguyễn Duy Anh đề nghị nhóm ông Tâm tiếp tục làm phần Web và nhờ các thành viên hỗ trợ một team khác code ứng dụng Mobile. [Đã đính chính: thu hẹp nội dung theo đúng phạm vi tài liệu dẫn]
-    - Y3: Ảnh chụp lịch sử GitHub ghi nhận một số hoạt động commit trên các repository WixdomPlanet nhưng chưa thể hiện đầy đủ lịch sử và chưa xác định toàn bộ danh tính tài khoản.
+    - Y1: Tại Biên bản hòa giải ngày 14/08/2024, Bị đơn nêu việc dự kiến nộp đơn phản tố và yêu cầu giám định chậm nhất ngày 30/08/2024, đồng thời đề nghị triệu tập ông Bùi Quang Dương làm người làm chứng.
+    - Y2: Thông báo ngày 10/11/2026 ấn định phiên hòa giải lúc 14 giờ ngày 16/11/2026; sau đó, ngày 23/11/2026, Tòa án ban hành Quyết định số 1207/2026/QĐXXST-DS đưa vụ án ra xét xử sơ thẩm lúc 08 giờ 30 phút ngày 10/12/2026.
+    - Y3: Trong phạm vi Hồ sơ hiện được nạp, chưa có biên bản hoặc văn bản chính thức ghi nhận kết quả phiên hòa giải ngày 16/11/2026 và việc xử lý các yêu cầu tố tụng nêu trên; Hồ sơ đang có TODO-32 để xác minh, thu thập nội dung này.
   - **Dữ kiện hỗ trợ:**
-    - **[Lời trình bày]** Ông Tâm trình bày về vai trò Techlead, phạm vi quyết định và quy trình giao việc, kiểm tra của ông Duy Anh cùng các co-founder `[Người dùng cung cấp, 16/11/2026]`.
-    - **[Tài liệu ghi nhận]** Ngày 26/02/2023, tài khoản A Duy Anh nhờ các thành viên hỗ trợ một team khác code ứng dụng Mobile, chủ yếu giải đáp API; ngày 24/02/2023 tài khoản này đề nghị nhóm ông Tâm tiếp tục làm phần Web `[ND-13, chưa xác định trang]` `[ND-15, PDF 9]`.
+    - **[Tài liệu ghi nhận]** Biên bản hòa giải ngày 14/08/2024 ghi nhận ý kiến của Bị đơn về việc dự kiến nộp đơn phản tố, yêu cầu giám định và đề nghị triệu tập người làm chứng Bùi Quang Dương `[TA-01, tr.3; PDF 3]`.
+    - **[Tài liệu ghi nhận]** Thông báo ngày 10/11/2026 ấn định phiên hòa giải lúc 14 giờ ngày 16/11/2026 `[TA-03, PDF 1]`.
+    - **[Tài liệu ghi nhận]** Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 đưa vụ án ra xét xử sơ thẩm lúc 08 giờ 30 phút ngày 10/12/2026 `[TA-04, PDF 1-2]`.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Bị đơn đề nghị giám định độc lập chất lượng phần mềm và triệu tập ông Bùi Quang Dương; cần kiểm tra hồ sơ để xác định các yêu cầu này đã được chính thức nộp, được Tòa án chấp nhận hoặc được giải quyết như thế nào `[BD-01, tr.5; PDF 5]` `[TA-01, tr.3; PDF 3]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Biên bản hòa giải ngày 14/08/2024 mới ghi nhận ý kiến và đề nghị tố tụng của Bị đơn, không tự chứng minh rằng Tòa án đã ra quyết định trưng cầu giám định hoặc triệu tập người làm chứng. Cần kiểm tra văn bản tố tụng tiếp theo, biên bản hòa giải ngày 16/11/2026 và hồ sơ chuẩn bị xét xử để xác định chính xác tình trạng giải quyết từng yêu cầu. (Cơ sở: `[TA-01, tr.3; PDF 3]`, `[TA-03, PDF 1]`, `[TA-04, PDF 1-2]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: trình tự xử lý yêu cầu phản tố, trưng cầu giám định, triệu tập người làm chứng, hòa giải và chuẩn bị xét xử; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y1 và Y2 có tài liệu hỗ trợ; Y3 cần thu thập thêm tài liệu tố tụng)
+    - Y1: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[TA-01, tr.3; PDF 3]`)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[TA-03, PDF 1]`, `[TA-04, PDF 1-2]`)
+    - Y3: [Chưa có dữ kiện trong hồ sơ] ([ngày chưa rõ]; Hồ sơ đang có [TD-32])
+  - **Việc liên quan:** [TD-13 hồ sơ]; [TD-32 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Chứng cứ] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+
+### 3.1. Vấn đề 1: Giao kết và thực hiện thỏa thuận gia công phần mềm WixdomPlanet giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab
+
+- **[LD-01] [Sự kiện/Hành vi] [Chưa chốt vai trò]** Luận điểm: Việc xác định trách nhiệm của ông Nguyễn Thành Tâm đối với sản phẩm WixdomPlanet cần đặt trong phạm vi công việc Techlead, cơ chế giao nhiệm vụ, kiểm tra và phê duyệt thực tế của các bên; không mặc nhiên đồng nhất chức danh Techlead với quyền quyết định toàn bộ yêu cầu, tiến độ và kết quả sản phẩm.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Theo lời trình bày của ông Tâm, ông được ông Nguyễn Duy Anh thuê làm Techlead, chủ yếu tham vấn, định hướng kỹ thuật và trực tiếp lập trình một số tính năng; source code được push hằng ngày để ông Duy Anh theo dõi, kiểm tra; các lập trình viên báo cáo cho ông Duy Anh, người cùng hai co-founder kiểm tra kết quả và quyết định thông qua hoặc yêu cầu sửa đổi; công việc được chia thành các phase và chỉ chuyển sang Phase 2 sau khi Phase 1 được thông qua.
+    - Y2: Các trao đổi ghi nhận ông Duy Anh đề nghị nhóm ông Tâm tiếp tục làm phần Web, đồng thời nhờ các thành viên hỗ trợ một nhóm khác phát triển ứng dụng Mobile và giải đáp API; ngày 03/03/2023, ông Duy Anh tiếp tục trao đổi về chi phí bảo trì hệ thống.
+    - Y3: Theo lời trình bày của ông Tâm, Open Lab dừng thuê ông do không đủ chi phí chi trả chứ không phải do sản phẩm Web hư hỏng; đây là thông tin do người dùng cung cấp, chưa có tài liệu xác nhận độc lập.
+    - Y4: Ảnh chụp lịch sử GitHub ghi nhận một số hoạt động commit trên các repository WixdomPlanet nhưng chưa thể hiện đầy đủ lịch sử và chưa xác định toàn bộ danh tính tài khoản.
+  - **Dữ kiện hỗ trợ:**
+    - **[Lời trình bày]** Ông Tâm trình bày về vai trò Techlead, phạm vi quyết định, việc cập nhật source code hằng ngày, quy trình chia phase, báo cáo, giao task và quyền kiểm tra, thông qua hoặc yêu cầu sửa đổi của ông Duy Anh cùng hai co-founder `[Người dùng cung cấp, 16/11/2026]`.
+    - **[Tài liệu ghi nhận]** Ngày 24/02/2023, ông Duy Anh thông báo chuyển phần Mobile cho nhóm khác và đề nghị nhóm ông Tâm tiếp tục làm Web; ngày 26/02/2023, ông Duy Anh nhờ Thạnh và Công hỗ trợ nhóm code Mobile về API; ngày 03/03/2023, ông Duy Anh trao đổi riêng về chi phí maintain hệ thống `[ND-13, chưa xác định trang]` `[ND-14, chưa xác định trang]` `[ND-15, PDF 9-12]`. Theo thông tin người dùng làm rõ, nhóm khác trực tiếp code ứng dụng Mobile, còn các thành viên được nhờ hỗ trợ giải đáp kỹ thuật và API `[Người dùng cung cấp, 17/11/2026]`.
+    - **[Lời trình bày]** Ông Tâm trình bày lý do Open Lab dừng thuê ông là không đủ chi phí chi trả chứ không phải sản phẩm Web hư hỏng nghiêm trọng `[Người dùng cung cấp, 17/11/2026]`.
     - **[Tài liệu ghi nhận]** Ảnh chụp lịch sử GitHub thể hiện một số commit và hoạt động trên hai repository `wixdomplanet-web`, `wixdomplanet-cms` trong khoảng 07/02/2023 – 26/06/2023 `[ND-18, PDF 34]`.
   - **Dữ kiện bất lợi đối ứng:**
     - **[Lời trình bày]** Open Lab cho rằng ông Tâm không hoàn thành phần mềm, sản phẩm không sử dụng được, có lỗi nghiêm trọng và không sửa chữa, khắc phục dù được yêu cầu `[BD-01, tr.3; PDF 3]` `[BD-02, tr.1-2; PDF 4-5]` `[TA-01, tr.3; PDF 3]`.
   - **Phản biện dự kiến & hướng đáp:**
-    - **[Nhận định AI]** Dữ kiện về giao việc và phân công có thể giúp xác định phạm vi trách nhiệm của từng thành viên, nhưng chưa tự xác định ai chịu trách nhiệm cuối cùng đối với từng chức năng; cần đối chiếu yêu cầu kỹ thuật, lịch sử sửa đổi, review và nghiệm thu. (Cơ sở: `[ND-13, chưa xác định trang]`, `[ND-15, PDF 9-12]`, `[ND-18, PDF 34]`, `[BD-01, tr.3; PDF 3]`; Giả định ngoài hồ sơ: không có.)
+    - **[Nhận định AI]** Dữ kiện về cơ chế giao việc, kiểm tra, phê duyệt, việc tiếp tục phân công hỗ trợ Web/Mobile và trao đổi về bảo trì có thể giúp làm rõ phạm vi trách nhiệm của từng thành viên; tuy nhiên, các dữ kiện này chưa tự xác định ai chịu trách nhiệm cuối cùng đối với từng chức năng hoặc chứng minh sản phẩm đã hoàn thành. Cần đối chiếu yêu cầu kỹ thuật, lịch sử sửa đổi, review, nghiệm thu và tài liệu về việc thực hiện công việc. (Cơ sở: `[ND-13, chưa xác định trang]`, `[ND-14, chưa xác định trang]`, `[ND-15, PDF 9-12]`, `[ND-18, PDF 34]`, `[BD-01, tr.3; PDF 3]`; Giả định ngoài hồ sơ: không có.)
   - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: tiêu chí xác định phạm vi công việc, nghĩa vụ và trách nhiệm trong quan hệ gia công/dịch vụ phần mềm; phân biệt với quan hệ lao động khi có tranh luận về bản chất quan hệ; người dùng tự tra cứu văn bản hiện hành]
-  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y1 chỉ có lời trình bày)
+  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y1 và Y3 chỉ có lời trình bày)
     - Y1: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[Người dùng cung cấp, 16/11/2026]`)
-    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-13, chưa xác định trang]`, `[ND-15, PDF 9]`)
-    - Y3: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-18, PDF 34]`; ảnh chỉ thể hiện một phần lịch sử)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-13, chưa xác định trang]`, `[ND-14, chưa xác định trang]`, `[ND-15, PDF 9-12]`; một phần nội dung về phạm vi hỗ trợ Mobile do người dùng làm rõ)
+    - Y3: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[Người dùng cung cấp, 17/11/2026]`)
+    - Y4: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-18, PDF 34]`; ảnh chỉ thể hiện một phần lịch sử)
   - **Việc liên quan:** [TD-17 hồ sơ]; [TD-18 hồ sơ]; [TD-31 hồ sơ]
   - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Sự kiện/Hành vi] ([ngày chưa rõ], AI đề xuất)
   - **Trạng thái:** [Đề xuất, ngày chưa rõ]
@@ -1155,6 +1190,8 @@ _(Nhóm việc gợi ý: `[Tra cứu căn cứ pháp lý]`, `[Chốt chiến lư
 - [ ] **[TDL-02] [Tra cứu căn cứ pháp lý]** (Ưu tiên: Cao) Tra cứu quy định về hiệu lực thỏa thuận thanh toán, phạm vi thay thế thỏa thuận trước, điều kiện thực hiện nghĩa vụ thanh toán và lãi suất do các bên thỏa thuận; đối chiếu riêng với nội dung Biên bản ngày 08/03/2023. (Liên quan: LD-03, LD-05)
 - [ ] **[TDL-03] [Tra cứu căn cứ pháp lý]** (Ưu tiên: Cao) Tra cứu căn cứ, điều kiện và nghĩa vụ chứng minh đối với yêu cầu hoàn trả tiền công đã nhận, bồi thường thiệt hại, xác định thiệt hại thực tế, mối quan hệ nhân quả và trách nhiệm liên đới. (Liên quan: LD-06, LD-07, LD-08)
 - [ ] **[TDL-04] [Rà soát toàn hồ sơ]** (Ưu tiên: Cao) Rà soát toàn bộ hồ sơ gốc để xác định tài liệu chứng minh việc Open Lab thực tế thanh toán 232.870.000 đồng cho Tekup, việc nhận và hoàn trả 280.000.000 đồng cho nhà đầu tư, danh tính nhà đầu tư, tài liệu về nguồn vốn và các tài liệu kỹ thuật chứng minh mối liên hệ giữa những khoản chi phí này với sản phẩm do ông Tâm thực hiện; chỉ kết luận về phạm vi tài liệu sau khi rà soát đầy đủ. (Liên quan: LD-07, LD-08)
+
+- [ ] **[TDL-05] [Chuẩn bị phiên tòa]** (Ưu tiên: Cao) Thu thập biên bản phiên hòa giải hoặc văn bản tố tụng ghi nhận kết quả phiên hòa giải dự kiến tổ chức lúc 14 giờ ngày 16/11/2026; xác minh phiên hòa giải có diễn ra hay không, thành phần tham gia và kết quả; đồng thời kiểm tra việc Bị đơn đã nộp đơn phản tố, yêu cầu trưng cầu giám định, đề nghị triệu tập ông Bùi Quang Dương và văn bản xử lý các yêu cầu này của Tòa án. Đối chiếu với Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 và chuẩn bị hồ sơ cho phiên tòa ngày 10/12/2026. (Liên quan: LD-09; [TD-13 hồ sơ]; [TD-32 hồ sơ])
 
 <!-- LC_INSERT_TDL_ABOVE -->
 
