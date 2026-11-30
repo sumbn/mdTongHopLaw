@@ -783,7 +783,26 @@ _(Sau khi người dùng xác nhận đã cập nhật Danh mục ở MỤC 1, A
 <!-- LC_INSERT_LD_ISSUE_4_ABOVE -->
 ```
 
-**📍 Vị trí 3b:** Thêm ngay trên dòng neo `<!-- LC_INSERT_LD_ISSUE_1_ABOVE -->` (tiểu mục 3.1):
+**📍 Vị trí 3b:** Thêm ngay trên dòng neo `- **[LD-02] [Chứng cứ] [Chưa chốt vai trò]** Luận điểm: Các tài liệu hiện có ghi nhận ông Tâm đã gửi đường dẫn thư mục tài liệu dự án và thực hiện một số hoạt động hỗ trợ kỹ thuật sau thời điểm ký Biên bản thỏa thuận; phạm vi và mức độ hoàn tất việc bàn giao cần được đối chiếu với nội dung tài liệu thực tế và yêu cầu của Open Lab.
+
+- **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+- **Ý chính:**
+  - Y1: Ngày 13/03/2023, ông Tâm gửi đường dẫn thư mục Google Drive Wixdomplanet Docs, trong đó ảnh chụp thể hiện các thư mục aws, cms, frontend và tệp build.txt.
+  - Y2: Ngày 31/05/2023 – 01/06/2023, ông Tâm tiếp tục hỗ trợ thông tin Cloudflare, cấu hình DNS và gỡ MFA theo trao đổi được ghi nhận.
+- **Dữ kiện hỗ trợ:**
+  - **[Tài liệu ghi nhận]** Tin nhắn Telegram ngày 13/03/2023 thể hiện ông Tâm gửi link Google Drive Wixdomplanet Docs và tin nhắn kèm nội dung gửi các key; ảnh chụp giao diện thư mục thể hiện ba thư mục aws, cms, frontend và tệp build.txt `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]` `[ND-10, chưa xác định trang]`.
+  - **[Tài liệu ghi nhận]** Tin nhắn ngày 31/05/2023 – 01/06/2023 ghi nhận ông Tâm gửi thông tin Cloudflare, hỗ trợ kiểm tra lỗi DNS và xác nhận đã gỡ MFA `[ND-10, chưa xác định trang]` `[KHAC-01, tr.21; PDF 23]`.
+- **Dữ kiện bất lợi đối ứng:**
+  - **[Tài liệu ghi nhận]** Tài khoản Duy Anh Nguyen nhắn rằng team không chuyển giao document; trong trao đổi Zalo ngày 07/01/2024, tài khoản Thanh Tam cũng nêu việc các thành viên không bàn giao source code và tài liệu dự án `[ND-11, chưa xác định trang]` `[ND-17, PDF 27]`.
+- **Phản biện dự kiến & hướng đáp:**
+  - **[Nhận định AI]** Việc gửi đường dẫn và các ảnh chụp hỗ trợ kỹ thuật là căn cứ để đối chiếu hoạt động bàn giao, nhưng chưa tự chứng minh toàn bộ nội dung bên trong các thư mục đã được bàn giao đầy đủ; cần kiểm tra dữ liệu gốc và toàn bộ trao đổi yêu cầu bổ sung document. (Cơ sở: `[ND-10, chưa xác định trang]`, `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]`, `[ND-11, chưa xác định trang]`; Giả định ngoài hồ sơ: không có.)
+- **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: nghĩa vụ bàn giao tài liệu, mã nguồn và phối hợp sau khi chấm dứt hoặc hoàn thành công việc theo thỏa thuận gia công/dịch vụ; người dùng tự tra cứu văn bản hiện hành]
+- **Độ vững về nguồn:** [Có tài liệu hỗ trợ] ([ngày chưa rõ])
+  - Y1: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]`, `[ND-10, chưa xác định trang]`)
+  - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-10, chưa xác định trang]`, `[KHAC-01, tr.21; PDF 23]`)
+- **Việc liên quan:** [TD-20 hồ sơ]; [TD-29 hồ sơ]; [TD-30 hồ sơ]
+- **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Chứng cứ] ([ngày chưa rõ], AI đề xuất)
+- **Trạng thái:** [Đề xuất, ngày chưa rõ]` (tiểu mục 3.1):
 
 ```markdown
 - **[Tham chiếu LD]** Xem LD-VD2 (3.2, tiêu đề cũ).
@@ -847,24 +866,25 @@ _(Ghi chú cuối: "Chốt vai trò không đổi trạng thái; LD-VD2 vẫn `[
 
 <!-- LC_SECTION_1_START -->
 
-- **Hồ sơ vụ việc liên kết:** [Mã hồ sơ – Tên vụ việc]
-- **Phiên bản Hồ sơ đã dùng làm nguồn:** [Mô tả do người dùng nêu, VD: bản cập nhật gần nhất người dùng đã xác nhận; không tự tạo ngày]
-- **Ngày làm việc hiện tại (người dùng nhập; xác nhận lại mỗi phiên, xem C.6):** [dd/mm/yyyy – do người dùng nhập; AI không tự điền]
-- **Loại vụ việc / Quan hệ pháp luật / Tội danh:** [Chép từ Hồ sơ MỤC 1]
-- **Giai đoạn tố tụng hiện tại:** [Chép từ Hồ sơ MỤC 1]
-- **Bên đang bảo vệ (Hệ quy chiếu Có lợi / Bất lợi):** [Họ tên – tư cách tố tụng; phải khớp Hồ sơ MỤC 1]
-- **Vai trò của người dùng:** [VD: Luật sư bảo vệ quyền và lợi ích hợp pháp của ...]
-- **Hướng bảo vệ của Bên đang bảo vệ:** [Chép từ Hồ sơ MỤC 1]
-- **Luận điểm của phía đối lập:** [Chép từ Hồ sơ MỤC 1]
-- **Danh mục vấn đề cần chứng minh (khớp Hồ sơ MỤC 1; mỗi vấn đề tương ứng một tiểu mục 3.x ở MỤC 3; sau khi Danh mục đổi thì mỗi mục có hậu tố `(→ 3.x)` theo Vị trí 8e):**
-  1. [...]
-  2. [...]
-  3. [...]
-- **Mốc thời hạn tố tụng / thời hiệu liên quan (chép từ hồ sơ, không tự tính):** [...]
-- **Sản phẩm văn bản dự kiến:** [VD: bản luận cứ bào chữa tại phiên sơ thẩm / bản luận cứ bảo vệ quyền lợi / văn bản kiến nghị gửi cơ quan điều tra / bản trình bày ý kiến / đơn kháng cáo ...]
-- **Đối tượng nhận văn bản:** [VD: Hội đồng xét xử / Kiểm sát viên / Điều tra viên / UBND ...]
-- **Quy cách hành văn (do người dùng chọn):** [Giọng văn, ngôi xưng, độ dài mong muốn, cách trình bày dẫn nguồn]
-- **Quy ước dẫn nguồn chính thức trong văn bản nộp (người dùng chọn; dùng ở Kịch bản 9):** [VD: mẫu một câu dẫn hoàn chỉnh, như "[Tên tài liệu], ngày lập, bút lục số ..."]
+- **Hồ sơ vụ việc liên kết:** Tranh chấp hợp đồng gia công phần mềm WixdomPlanet (ông Nguyễn Thành Tâm – Công ty Cổ phần Open Lab).
+- **Phiên bản Hồ sơ đã dùng làm nguồn:** [Chưa có thông tin]
+- **Ngày làm việc hiện tại (người dùng nhập; xác nhận lại mỗi phiên, xem C.6):** [Chưa có thông tin]
+- **Loại vụ việc / Quan hệ pháp luật / Tội danh:** Dân sự – Hợp đồng / Tranh chấp hợp đồng gia công phần mềm, thỏa thuận thanh toán dịch vụ.
+- **Giai đoạn tố tụng hiện tại:** Đã có Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 đưa vụ án ra xét xử sơ thẩm; phiên tòa dự kiến mở lúc 08 giờ 30 phút ngày 10/12/2026 tại TAND Khu vực 1 – Đà Nẵng.
+- **Bên đang bảo vệ (Hệ quy chiếu Có lợi / Bất lợi):** Nguyên đơn – Ông Nguyễn Thành Tâm.
+- **Vai trò của người dùng:** [Chưa có thông tin]
+- **Hướng bảo vệ của Bên đang bảo vệ:** Bảo vệ quyền và lợi ích hợp pháp của Nguyên đơn – ông Nguyễn Thành Tâm; làm rõ phạm vi công việc, vai trò Techlead và quyền kiểm soát thực tế của ông Tâm đối với sản phẩm WixdomPlanet; chứng minh nguồn gốc khoản tiền công còn thiếu 197.000.000 đồng và nội dung cam kết thanh toán tại Biên bản thỏa thuận ngày 08/03/2023; xác định tình trạng thực hiện nghĩa vụ thanh toán của Open Lab; phản bác riêng yêu cầu hoàn trả 61.263.333 đồng và yêu cầu bồi thường thiệt hại 512.870.000 đồng của Bị đơn.
+- **Luận điểm của phía đối lập:** [Chưa có thông tin]
+- \*\*Danh mục vấn đề cần chứng minh (khớp Hồ sơ MỤC 1; mỗi vấn đề tương ứng một tiểu mục 3.x ở MỤC 3; sau khi Danh mục đổi thì mỗi mục có hậu tố `(→ 3.x)` theo Vị trí 8e):
+  1. Giao kết và thực hiện thỏa thuận gia công phần mềm WixdomPlanet giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab.
+  2. Hiệu lực, nội dung cam kết thanh toán 197.000.000 đồng và lãi suất 9,4%/năm tại Biên bản thỏa thuận ngày 08/03/2023.
+  3. Nghĩa vụ thanh toán, vi phạm nghĩa vụ và cách tính tiền nợ gốc, tiền lãi phát sinh của Công ty Cổ phần Open Lab.
+  4. Căn cứ đối với các yêu cầu phản tố của Công ty Cổ phần Open Lab về hoàn trả tiền công đã nhận và bồi thường thiệt hại.
+- **Mốc thời hạn tố tụng / thời hiệu liên quan:** Biên bản thỏa thuận xác định hạn cuối thanh toán là ngày 31/12/2023; Đơn khởi kiện tạm tính lãi đến ngày 27/03/2024. Thông báo của Tòa án ngày 10/11/2026 ấn định phiên hòa giải lúc 14 giờ ngày 16/11/2026. Quyết định số 1207/2026/QĐXXST-DS ngày 23/11/2026 ấn định phiên tòa sơ thẩm lúc 08 giờ 30 phút ngày 10/12/2026.
+- **Sản phẩm văn bản dự kiến:** [Chưa có thông tin]
+- **Đối tượng nhận văn bản:** [Chưa có thông tin]
+- **Quy cách hành văn (do người dùng chọn):** [Chưa có thông tin]
+- **Quy ước dẫn nguồn chính thức trong văn bản nộp (người dùng chọn; dùng ở Kịch bản 9):** [Chưa có thông tin]
 - **Chế độ gợi ý ứng viên căn cứ pháp lý (B.8; mặc định Tắt):** Tắt
 <!-- LC_SECTION_1_END -->
 
@@ -916,17 +936,175 @@ _(Chức năng: mỗi luận điểm một thẻ, đặt ở vấn đề chính;
 
 <!-- LC_INSERT_LD_PROCEDURE_ABOVE -->
 
-### 3.1. Vấn đề 1: [Tên vấn đề — khớp với Danh mục tại MỤC 1]
+### 3.1. Vấn đề 1: Giao kết và thực hiện thỏa thuận gia công phần mềm WixdomPlanet giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab
 
-<!-- LC_INSERT_LD_ISSUE_1_ABOVE -->
+- **[LD-01] [Sự kiện/Hành vi] [Chưa chốt vai trò]** Luận điểm: Việc xác định trách nhiệm của ông Nguyễn Thành Tâm đối với sản phẩm WixdomPlanet cần đặt trong phạm vi công việc Techlead, cơ chế giao nhiệm vụ và quyền kiểm tra, quyết định thực tế của các bên; không mặc nhiên đồng nhất chức danh Techlead với quyền quyết định toàn bộ yêu cầu và kết quả sản phẩm.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Theo lời trình bày của ông Tâm, ông được thuê làm Techlead, chủ yếu tham vấn, định hướng kỹ thuật và trực tiếp lập trình một số tính năng, không tự quyết định cuối cùng toàn bộ hướng phát triển sản phẩm.
+    - Y2: Các trao đổi được ghi nhận thể hiện ông Nguyễn Duy Anh trực tiếp giao nhiệm vụ cho nhóm phát triển, phân công tiếp tục làm Web và tổ chức đội khác phát triển Mobile.
+    - Y3: Ảnh chụp lịch sử GitHub ghi nhận một số hoạt động commit trên các repository WixdomPlanet nhưng chưa thể hiện đầy đủ lịch sử và chưa xác định toàn bộ danh tính tài khoản.
+  - **Dữ kiện hỗ trợ:**
+    - **[Lời trình bày]** Ông Tâm trình bày về vai trò Techlead, phạm vi quyết định và quy trình giao việc, kiểm tra của ông Duy Anh cùng các co-founder `[Người dùng cung cấp, 16/11/2026]`.
+    - **[Tài liệu ghi nhận]** Ngày 26/02/2023, tài khoản A Duy Anh nhờ các thành viên hỗ trợ một team khác code ứng dụng Mobile, chủ yếu giải đáp API; ngày 24/02/2023 tài khoản này đề nghị nhóm ông Tâm tiếp tục làm phần Web `[ND-13, chưa xác định trang]` `[ND-15, PDF 9]`.
+    - **[Tài liệu ghi nhận]** Ảnh chụp lịch sử GitHub thể hiện một số commit và hoạt động trên hai repository `wixdomplanet-web`, `wixdomplanet-cms` trong khoảng 07/02/2023 – 26/06/2023 `[ND-18, PDF 34]`.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Open Lab cho rằng ông Tâm không hoàn thành phần mềm, sản phẩm không sử dụng được, có lỗi nghiêm trọng và không sửa chữa, khắc phục dù được yêu cầu `[BD-01, tr.3; PDF 3]` `[BD-02, tr.1-2; PDF 4-5]` `[TA-01, tr.3; PDF 3]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Dữ kiện về giao việc và phân công có thể giúp xác định phạm vi trách nhiệm của từng thành viên, nhưng chưa tự xác định ai chịu trách nhiệm cuối cùng đối với từng chức năng; cần đối chiếu yêu cầu kỹ thuật, lịch sử sửa đổi, review và nghiệm thu. (Cơ sở: `[ND-13, chưa xác định trang]`, `[ND-15, PDF 9-12]`, `[ND-18, PDF 34]`, `[BD-01, tr.3; PDF 3]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: tiêu chí xác định phạm vi công việc, nghĩa vụ và trách nhiệm trong quan hệ gia công/dịch vụ phần mềm; phân biệt với quan hệ lao động khi có tranh luận về bản chất quan hệ; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y1 chỉ có lời trình bày)
+    - Y1: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[Người dùng cung cấp, 16/11/2026]`)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-13, chưa xác định trang]`, `[ND-15, PDF 9]`)
+    - Y3: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-18, PDF 34]`; ảnh chỉ thể hiện một phần lịch sử)
+  - **Việc liên quan:** [TD-17 hồ sơ]; [TD-18 hồ sơ]; [TD-31 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Sự kiện/Hành vi] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
 
-### 3.2. Vấn đề 2: [Tên vấn đề — khớp với Danh mục tại MỤC 1]
+### 3.2. Vấn đề 2: Hiệu lực, nội dung cam kết thanh toán 197.000.000 đồng và lãi suất 9,4%/năm tại Biên bản thỏa thuận ngày 08/03/2023
 
-<!-- LC_INSERT_LD_ISSUE_2_ABOVE -->
+- **[LD-03] [Hậu quả tài sản] [Chưa chốt vai trò]** Luận điểm: Biên bản thỏa thuận ngày 08/03/2023 và bản sao chứng thực ghi nhận cam kết của Open Lab thanh toán bằng tiền mặt 197.000.000 đồng trước ngày 31/12/2023, áp dụng lãi suất 9,4%/năm và thay thế toàn bộ thỏa thuận trước đó; nội dung điều kiện thanh toán mà Bị đơn viện dẫn cần được đối chiếu với toàn văn Biên bản và Phụ lục A.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Bản sao chứng thực Biên bản thỏa thuận ghi nhận nghĩa vụ thanh toán 197.000.000 đồng trước ngày 31/12/2023, lãi suất 9,4%/năm và nội dung thay thế toàn bộ thỏa thuận trước đó.
+    - Y2: Open Lab xác nhận đã ký Biên bản với tổng số tiền 197.000.000 đồng nhưng đưa ra cách giải thích rằng việc thanh toán phụ thuộc vào điều kiện hoàn thành công việc và chất lượng sản phẩm.
+  - **Dữ kiện hỗ trợ:**
+    - **[Tài liệu ghi nhận]** Bản sao chứng thực số 004619 ngày 27/03/2024 của Biên bản thỏa thuận và Phụ lục A ghi nhận Open Lab cam kết thanh toán bằng tiền mặt 197.000.000 đồng trước ngày 31/12/2023; thỏa thuận thay thế toàn bộ thỏa thuận trước đó và áp dụng lãi suất 9,4%/năm `[ND-03, tr.1-3; PDF 1-3]`.
+    - **[Lời trình bày]** Công văn số 2006/CV-OPENLAB xác nhận hai bên đã ký Biên bản ngày 08/03/2023 với tổng số tiền 197.000.000 đồng `[BD-01, tr.3-4; PDF 3-4]`.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Open Lab cho rằng việc thanh toán 197.000.000 đồng chỉ phát sinh khi ông Tâm hoàn thành khối lượng, chất lượng công việc theo cam kết và cho rằng sản phẩm sau khi bàn giao chưa hoàn chỉnh, không sử dụng được `[BD-01, tr.3-4; PDF 3-4]` `[BD-02, tr.1-2; PDF 4-5]`.
+    - **[⚠️ CẢNH BÁO TÀI LIỆU]** Hình chụp Biên bản trong Vi bằng có một số chữ bị nhòe và trang 27 có hai dấu tròn đóng gần nhau `[KHAC-01, tr.26-27; PDF 28-29]`; bản sao chứng thực được lập sau đó ghi nhận nội dung khớp với hình chụp `[ND-03, tr.1-3; PDF 1-3]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Nội dung về thời hạn, lãi suất và thay thế thỏa thuận trước đã được ghi nhận trong bản sao chứng thực, trong khi Bị đơn viện dẫn điều kiện hoàn thành công việc; cần đối chiếu trực tiếp điều khoản của Biên bản với căn cứ mà Bị đơn dùng để giải thích điều kiện thanh toán. (Cơ sở: `[ND-03, tr.1-3; PDF 1-3]`, `[BD-01, tr.3-4; PDF 3-4]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: hiệu lực của thỏa thuận thanh toán được ký giữa các bên; phạm vi thay thế thỏa thuận trước; việc xác định điều kiện thực hiện nghĩa vụ thanh toán; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Có tài liệu hỗ trợ] ([ngày chưa rõ])
+    - Y1: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-03, tr.1-3; PDF 1-3]`)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[BD-01, tr.3-4; PDF 3-4]`)
+  - **Việc liên quan:** [TD-01 hồ sơ]; [TD-16 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Hậu quả tài sản] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+- **[LD-04] [Hậu quả tài sản] [Chưa chốt vai trò]** Luận điểm: Khoản tiền 197.000.000 đồng cần được đối chiếu từ cơ cấu tiền công, phương thức thanh toán bằng tiền mặt và Token trong từng giai đoạn, thay vì chỉ căn cứ vào cách xác định nguồn gốc khoản tiền của một phía.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Theo cách xác định của ông Tâm, khoản 197.000.000 đồng gồm 72.000.000 đồng tiền công còn thiếu tháng 04–07/2022, 100.000.000 đồng tháng 08–11/2022 và 25.000.000 đồng tháng 01/2023.
+    - Y2: Email ngày 28/08/2022 và 02/09/2022 ghi nhận phương án tiền công 25.000.000 đồng/tháng, trong đó có phần 18.000.000 đồng được quy đổi sang Token cho các tháng trước và giai đoạn tiếp theo.
+    - Y3: Trao đổi ngày 09/02/2023 ghi nhận phương án tiền mặt hoặc Token và cơ cấu riêng của ông Tâm gồm một khoản hỗ trợ tiền mặt, phần còn lại quy đổi Token.
+  - **Dữ kiện hỗ trợ:**
+    - **[Lời trình bày]** Ông Tâm xác định tổng tiền công còn thiếu gồm 72.000.000 đồng của tháng 04–07/2022, 100.000.000 đồng của tháng 08–11/2022 và 25.000.000 đồng tháng 01/2023, tổng cộng 197.000.000 đồng `[Người dùng cung cấp, 16/11/2026]`.
+    - **[Tài liệu ghi nhận]** Email ngày 28/08/2022 ghi nhận mức tiền công 25.000.000 đồng/tháng, trong đó 18.000.000 đồng được trả bằng Token đối với các tháng 04–07/2022; email ngày 02/09/2022 tiếp tục xác nhận số lượng Token gồm phần retroactive các tháng 04–07 và ba tháng 08–10/2022 `[ND-04, chưa xác định trang]` `[ND-05, chưa xác định trang]`.
+    - **[Tài liệu ghi nhận]** Tin nhắn ngày 09/02/2023 của A Duy Anh ghi nhận trường hợp ông Tâm có một khoản hỗ trợ tiền mặt, phần còn lại quy đổi Token; đồng thời nêu lựa chọn 100% Token hoặc 100% tiền mặt `[ND-09, chưa xác định trang]`.
+    - **[Tài liệu ghi nhận]** Bảng tính Phu_luc_A_tam thể hiện tỷ lệ Token theo các tháng 04–07/2022 và 08–11/2022, đồng thời ghi tổng giá trị tiền lương 197.000.000 đồng `[2-Tap-bang-chung.pdf, PDF 5]`.
+    - **[⚠️ CẢNH BÁO TÀI LIỆU]** Ảnh chụp bảng tính Phu_luc_A_tam tại Vi bằng thể hiện số tiền và phần tính lãi giả định, nhưng vẫn cần đối chiếu tệp Google Sheets gốc `[KHAC-01, tr.8; PDF 10]`.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Open Lab cho rằng ông Tâm chuyển sang Token từ tháng 09–12/2022, đã xác nhận nhận Token qua email ngày 20/02/2023; Công văn số 2006 lại trình bày ông Tâm đề nghị chuyển tiền công sang cổ phần từ tháng 10/2022 `[BD-02, tr.1-2; PDF 4-5]` `[BD-01, tr.2; PDF 2]`.
+    - **[Ghi nhận sự khác biệt]** Open Lab xác định khoản 197.000.000 đồng là tiền công còn lại của các tháng 09, 10, 11/2022 `[BD-02, tr.2; PDF 5]`, trong khi cách xác định của ông Tâm bao gồm nhiều giai đoạn từ tháng 04/2022 đến tháng 01/2023.
+    - **[⚠️ CẢNH BÁO TÀI LIỆU]** Hợp đồng dịch vụ ngày 31/07/2022 ghi phí 7.700.000 đồng/tháng, không ghi rõ tên sản phẩm WixdomPlanet và bản scan để trống phần chữ ký hai bên `[ND-02, PDF 1-2]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Các nguồn hiện có thể hiện sự khác nhau về thời điểm bắt đầu chuyển sang Token, thời gian tính tiền công và phương thức thanh toán; cần đối chiếu bảng tính gốc, lịch sử ví Token, sao kê và từng khoản tiền thực nhận để xác định chính xác cấu thành 197.000.000 đồng. (Cơ sở: `[ND-04, chưa xác định trang]`, `[ND-05, chưa xác định trang]`, `[ND-09, chưa xác định trang]`, `[BD-01, tr.2; PDF 2]`, `[BD-02, tr.1-2; PDF 4-5]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: xác định nghĩa vụ thanh toán tiền công trong quan hệ dịch vụ/gia công và việc thay đổi phương thức thanh toán; phân biệt với quan hệ lao động khi có tranh luận; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y1 chỉ có lời trình bày; bảng tính có cảnh báo)
+    - Y1: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[Người dùng cung cấp, 16/11/2026]`)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-04, chưa xác định trang]`, `[ND-05, chưa xác định trang]`)
+    - Y3: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-09, chưa xác định trang]`)
+  - **Việc liên quan:** [TD-10 hồ sơ]; [TD-19 hồ sơ]; [TD-21 hồ sơ]; [TD-22 hồ sơ]; [TD-23 hồ sơ]; [TD-25 hồ sơ]; [TD-26 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Hậu quả tài sản] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+  <!-- LC_INSERT_LD_ISSUE_2_ABOVE -->
 
-### 3.3. Vấn đề 3: [Tên vấn đề — khớp với Danh mục tại MỤC 1]
+### 3.3. Vấn đề 3: Nghĩa vụ thanh toán, vi phạm nghĩa vụ và cách tính tiền nợ gốc, tiền lãi phát sinh của Công ty Cổ phần Open Lab
 
-<!-- LC_INSERT_LD_ISSUE_3_ABOVE -->
+- **[LD-05] [Hậu quả tài sản] [Chưa chốt vai trò]** Luận điểm: Việc xác định nghĩa vụ thanh toán và khoản tiền còn phải trả cần đối chiếu thời hạn 31/12/2023, mức lãi suất 9,4%/năm trong Biên bản thỏa thuận và tình trạng thanh toán thực tế sau khi thỏa thuận được ký kết.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Biên bản thỏa thuận ghi nhận khoản thanh toán 197.000.000 đồng, thời hạn trước ngày 31/12/2023 và lãi suất 9,4%/năm đến khi nhận đủ tiền.
+    - Y2: Các trao đổi tháng 12/2023 và tháng 01/2024 ghi nhận việc ông Tâm yêu cầu thực hiện nghĩa vụ thanh toán và phản hồi của phía Open Lab về tình trạng tài chính.
+    - Y3: Theo lời trình bày của ông Tâm, sau ngày ký Biên bản ông chưa nhận được khoản thanh toán nào thuộc số tiền gốc 197.000.000 đồng.
+  - **Dữ kiện hỗ trợ:**
+    - **[Tài liệu ghi nhận]** Bản sao chứng thực Biên bản thỏa thuận ghi nhận hạn thanh toán ngày 31/12/2023 và lãi suất 9,4%/năm tính hàng tháng đến khi Bên B nhận đủ tiền `[ND-03, tr.1-3; PDF 1-3]`.
+    - **[Tài liệu ghi nhận]** Ngày 17/12/2023, ông Tâm nhắc ông Duy Anh về thời hạn thanh toán; tài khoản Duy Anh Nguyen phản hồi về khó khăn tài chính và tình trạng mã nguồn `[ND-16, PDF 23-25]`.
+    - **[Tài liệu ghi nhận]** Ngày 07/01/2024, tài khoản Thanh Tam phản hồi rằng khi có tiền sẽ báo để thanh toán; nội dung trao đổi cũng đề cập khoản tiền công chưa được thanh toán `[ND-17, PDF 26]`.
+    - **[Lời trình bày]** Ông Tâm xác nhận sau ngày 08/03/2023 chưa nhận được khoản thanh toán nào trong số tiền gốc 197.000.000 đồng theo Biên bản `[Người dùng cung cấp, 16/11/2026]`.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Open Lab trình bày đã thanh toán 33.763.333 đồng tiền công các tháng 05–08/2022 và 25.000.000 đồng trong tháng 01/2023, đồng thời cho rằng khoản 25.000.000 đồng là tiền công tháng 12/2022 `[BD-01, tr.2, 4; PDF 2, 4]` `[BD-02, tr.1-2; PDF 4-5]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Các trao đổi tháng 12/2023 và tháng 01/2024 có thể hỗ trợ làm rõ việc yêu cầu thanh toán và phản hồi của phía Open Lab, nhưng chưa thay thế được việc đối chiếu sao kê để xác định chính xác các khoản đã thanh toán hoặc chưa thanh toán theo Biên bản. (Cơ sở: `[ND-16, PDF 23-25]`, `[ND-17, PDF 26]`, `[ND-03, tr.1-3; PDF 1-3]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: thực hiện nghĩa vụ trả tiền, thời điểm phát sinh chậm thực hiện nghĩa vụ và lãi do chậm trả theo thỏa thuận; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y3 chỉ có lời trình bày)
+    - Y1: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-03, tr.1-3; PDF 1-3]`)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-16, PDF 23-25]`, `[ND-17, PDF 26]`)
+    - Y3: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[Người dùng cung cấp, 16/11/2026]`)
+  - **Việc liên quan:** [TD-04 hồ sơ]; [TD-10 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Hậu quả tài sản] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+  <!-- LC_INSERT_LD_ISSUE_3_ABOVE -->
+
+### 3.4. Vấn đề 4: Căn cứ đối với các yêu cầu phản tố của Công ty Cổ phần Open Lab về hoàn trả tiền công đã nhận và bồi thường thiệt hại
+
+- **[LD-06] [Hậu quả tài sản] [Chưa chốt vai trò]** Luận điểm: Yêu cầu buộc ông Tâm hoàn trả 61.263.333 đồng cần được đối chiếu riêng theo từng khoản tiền, thời điểm nhận, kỳ tiền công tương ứng và phương thức thanh toán, không gộp các khoản có thời điểm và bản chất thanh toán khác nhau.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Bị đơn xác định khoản tiền yêu cầu hoàn trả gồm 33.763.333 đồng tiền công các tháng 05–08/2022, 25.000.000 đồng được cho là tiền công tháng 12/2022 và 2.500.000 đồng tiền lãi.
+    - Y2: Ảnh chụp sao kê được nạp ghi nhận bốn giao dịch tổng cộng 26.763.333 đồng, trong khi tài liệu thuế ghi nhận thu nhập chịu thuế và số thuế khấu trừ nhưng không hiển thị kỳ tính thuế.
+    - Y3: Ông Tâm trình bày khoản 25.000.000 đồng đã nhận là tiền công tháng 12/2022, trong khi Open Lab trình bày giao dịch chuyển tiền trong tháng 01/2023 là thanh toán cho tháng 12/2022.
+  - **Dữ kiện hỗ trợ:**
+    - **[Tài liệu ghi nhận]** Ảnh chụp trích dẫn sao kê ghi nhận bốn giao dịch lần lượt 7.000.000 đồng, 7.000.000 đồng, 5.833.333 đồng và 6.930.000 đồng, tổng 26.763.333 đồng `[ND-07, chưa xác định trang]`.
+    - **[⚠️ CẢNH BÁO TÀI LIỆU]** Các ảnh sao kê là kết quả lọc từ ứng dụng ngân hàng, chưa hiển thị đầy đủ thông tin người chuyển, tài khoản và xác nhận ngân hàng `[ND-07, chưa xác định trang]`.
+    - **[Tài liệu ghi nhận]** Ảnh tra cứu thuế ghi thu nhập chịu thuế 37.514.815 đồng, thuế đã khấu trừ 3.751.482 đồng và số còn lại sau khấu trừ 33.763.333 đồng; ảnh không thể hiện kỳ tính thuế hoặc năm quyết toán `[ND-06, chưa xác định trang]`.
+    - **[Lời trình bày]** Ông Tâm xác định tiền công tháng 12/2022 đã được thanh toán đầy đủ, còn tiền công tháng 01/2023 chưa được thanh toán `[Người dùng cung cấp, 16/11/2026]`.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Open Lab trình bày đã thanh toán 33.763.333 đồng cho các tháng 05–08/2022 và 25.000.000 đồng trong tháng 01/2023; trên cơ sở đó yêu cầu ông Tâm hoàn trả 58.763.333 đồng cùng 2.500.000 đồng tiền lãi `[BD-01, tr.2, 4; PDF 2, 4]` `[BD-02, tr.1-3; PDF 4-6]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Số liệu sao kê, số liệu thuế và lời trình bày của các bên hiện có chênh lệch về số tiền, kỳ thanh toán và cách phân bổ; cần đối chiếu bản sao kê chính thức, quyết toán thuế và chứng từ khoản 25.000.000 đồng trước khi xác định từng khoản có thuộc diện hoàn trả hay không. (Cơ sở: `[ND-06, chưa xác định trang]`, `[ND-07, chưa xác định trang]`, `[BD-01, tr.2, 4; PDF 2, 4]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: điều kiện yêu cầu hoàn trả tiền công/dịch vụ đã thanh toán và căn cứ xác định khoản tiền được nhận có căn cứ hay không; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y1–Y2 cần đối chiếu kỳ tính thuế và chứng từ ngân hàng)
+    - Y1: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[BD-01, tr.2, 4; PDF 2, 4]`)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-06, chưa xác định trang]`; riêng dữ liệu ND-07 có cảnh báo tài liệu)
+    - Y3: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[Người dùng cung cấp, 16/11/2026]`)
+  - **Việc liên quan:** [TD-10 hồ sơ]; [TD-21 hồ sơ]; [TD-24 hồ sơ]; [TD-25 hồ sơ]; [TD-26 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Hậu quả tài sản] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+
+- **[LD-07] [Hậu quả tài sản] [Chưa chốt vai trò]** Luận điểm: Khoản 232.870.000 đồng theo Hợp đồng dịch vụ giữa Open Lab và Tekup cần được phân biệt giữa giá trị hợp đồng, khoản tiền thực tế đã thanh toán và mối liên hệ giữa công việc của Tekup với thiệt hại mà Open Lab quy cho ông Tâm.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Hợp đồng ngày 13/04/2023 ghi nhận Open Lab thuê Tekup thiết kế và lập trình hệ thống Wixdom với giá trị trọn gói 232.870.000 đồng.
+    - Y2: Open Lab sử dụng khoản chi phí thuê Tekup để trình bày yêu cầu bồi thường nhưng trong tài liệu đã nạp chưa thấy chứng từ thanh toán và tài liệu kỹ thuật đối chiếu cụ thể giữa sản phẩm trước đó với phạm vi công việc Tekup thực hiện.
+  - **Dữ kiện hỗ trợ:**
+    - **[Tài liệu ghi nhận]** Hợp đồng dịch vụ số 130423/HDDV-TEKUP-OPEN LAB ngày 13/04/2023 ghi nhận phạm vi thiết kế, lập trình hệ thống Wixdom từ ngày 13/04/2023 đến 30/06/2023 với tổng giá trị 232.870.000 đồng `[KHAC-02, tr.1, 3, 9; PDF 1, 3, 10]` [Chưa đối chiếu hình ảnh gốc].
+    - **[Tài liệu ghi nhận]** Phạm vi hợp đồng gồm các nhóm tính năng Setup, Authentication, Community, Event, Mission, Wallet và Report `[KHAC-02, tr.1, 3, 10-12; PDF 1, 3, 11-13]` [Chưa đối chiếu hình ảnh gốc].
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Open Lab cho rằng phần mềm do ông Tâm thực hiện không đáp ứng yêu cầu và công ty phải thuê Tekup phát triển lại; Công văn số 2006/CV-OPENLAB ghi chi phí tại trang 3 là 250 triệu đồng, nhưng trang 5 ghi 232.870.000 đồng `[BD-01, tr.3, 5; PDF 3, 5]`.
+    - **[⚠️ CẢNH BÁO TÀI LIỆU]** Tệp scan Hợp đồng Tekup bị trùng trang 3, nhảy số điều khoản và Phụ lục 01 không có chữ ký, con dấu, đồng thời ghi số hiệu hợp đồng khác `[KHAC-02, tr.1, 3, 9-12; PDF 1, 3-4, 10-13]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Hợp đồng Tekup ghi nhận một giao dịch thuê dịch vụ và giá trị hợp đồng, nhưng tự thân chưa thể hiện việc khoản tiền đã thực tế được thanh toán hoặc chứng minh toàn bộ chi phí này phát sinh do lỗi của ông Tâm; cần đối chiếu bản gốc, chứng từ thanh toán và phạm vi kỹ thuật của hai hệ thống. (Cơ sở: `[KHAC-02, tr.1, 3, 9; PDF 1, 3, 10]`, `[BD-01, tr.3, 5; PDF 3, 5]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: căn cứ xác định thiệt hại thực tế, nghĩa vụ chứng minh khoản chi phí khắc phục và mối liên hệ giữa chi phí phát sinh với hành vi bị cho là vi phạm; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Một phần] ([ngày chưa rõ]; Y1 có tài liệu hợp đồng nhưng chưa đối chiếu hình ảnh gốc; Y2 chưa có dữ kiện về chứng từ thanh toán và mối liên hệ thiệt hại)
+    - Y1: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[KHAC-02, tr.1, 3, 9; PDF 1, 3, 10]`; chưa đối chiếu hình ảnh gốc)
+    - Y2: [Chưa có dữ kiện trong hồ sơ] ([ngày chưa rõ]; nhận xét về phạm vi tài liệu đã nạp)
+  - **Việc liên quan:** [TD-07 hồ sơ]; [TD-08 hồ sơ]; [TD-17 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Hậu quả tài sản] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+
+- **[LD-08] [Hậu quả tài sản] [Chưa chốt vai trò]** Luận điểm: Yêu cầu hoàn trả 280.000.000 đồng cho nhà đầu tư và buộc ông Tâm liên đới bồi thường hiện được ghi nhận qua lời trình bày của Open Lab; cần đối chiếu nguồn tiền, nhà đầu tư, giao dịch hoàn trả và căn cứ xác định trách nhiệm của ông Tâm.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Open Lab trình bày khoản 280.000.000 đồng là tiền phải hoàn trả cho nhà đầu tư và đưa khoản này vào yêu cầu bồi thường 512.870.000 đồng.
+    - Y2: Trong phạm vi tài liệu đã nạp, chưa thấy tài liệu đối chiếu về danh tính nhà đầu tư, việc nhận vốn, nghĩa vụ hoàn trả, giao dịch hoàn trả hoặc quan hệ giữa khoản tiền này với hành vi cụ thể của ông Tâm.
+  - **Dữ kiện hỗ trợ:**
+    - Không có trong Hồ sơ đã nạp.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Lời trình bày]** Open Lab yêu cầu ông Tâm hoàn trả 280.000.000 đồng tiền cho nhà đầu tư trong tổng yêu cầu phản tố 512.870.000 đồng `[BD-01, tr.4-5; PDF 4-5]` `[BD-02, tr.3; PDF 6]`.
+    - **[Ghi nhận sự khác biệt]** Tại Biên bản hòa giải ngày 14/08/2024, đại diện Bị đơn nêu yêu cầu ông Tâm liên đới cùng nhóm xây dựng sản phẩm bồi thường 512.870.000 đồng, bổ sung nội dung trách nhiệm liên đới so với cách trình bày trong Công văn số 2006/CV-OPENLAB `[TA-01, tr.3; PDF 3]` `[BD-01, tr.4-5; PDF 4-5]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Trong phạm vi tài liệu đã nạp, khoản 280.000.000 đồng hiện được thể hiện qua lời trình bày của Bị đơn; cần rà soát toàn bộ hồ sơ gốc để xác định có tài liệu đối chiếu về nhà đầu tư, khoản vốn nhận, nghĩa vụ hoàn trả và chứng từ giao dịch hay không. (Cơ sở: `[BD-01, tr.4-5; PDF 4-5]`, `[BD-02, tr.3; PDF 6]`, `[TA-01, tr.3; PDF 3]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: căn cứ và điều kiện xác định nghĩa vụ bồi thường, mối quan hệ nhân quả và trách nhiệm liên đới; yêu cầu chứng minh khoản tiền hoàn trả cho nhà đầu tư; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Chỉ có lời trình bày] ([ngày chưa rõ])
+    - Y1: [Chỉ có lời trình bày] ([ngày chưa rõ]; `[BD-01, tr.4-5; PDF 4-5]`, `[BD-02, tr.3; PDF 6]`)
+    - Y2: [Chưa có dữ kiện trong hồ sơ] ([ngày chưa rõ]; nhận xét về phạm vi tài liệu đã nạp)
+  - **Việc liên quan:** [TDL-04]; [TD-13 hồ sơ]; [TD-14 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Hậu quả tài sản] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+  <!-- LC_INSERT_LD_ISSUE_4_ABOVE -->
 
 <!-- LC_INSERT_NEW_ISSUE_ABOVE -->
 
@@ -969,6 +1147,11 @@ _(Cấu trúc chuẩn:)_
 ```
 
 _(Nhóm việc gợi ý: `[Tra cứu căn cứ pháp lý]`, `[Chốt chiến lược với thân chủ]`, `[Củng cố dữ kiện]`, `[Làm việc với thân chủ]`, `[Rà soát toàn hồ sơ]`, `[Chuẩn bị đối đáp]`, `[Thời hạn]`, `[Hoàn thiện bản văn]`. Việc thu thập hoặc xác minh chứng cứ đã có TODO ở Hồ sơ MỤC 4 thì dẫn `[TD-xx hồ sơ]`, không tạo TDL trùng. Các nhóm cần tài liệu chứng minh mới được đóng: xem Kịch bản 4.)_
+
+- [ ] **[TDL-01] [Tra cứu căn cứ pháp lý]** (Ưu tiên: Cao) Tra cứu tiêu chí xác định bản chất quan hệ giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab (quan hệ dịch vụ/gia công hay quan hệ lao động), phạm vi nghĩa vụ của người đảm nhiệm vai trò Techlead và việc phân định trách nhiệm giữa các thành viên tham gia dự án. (Liên quan: LD-01, LD-04)
+- [ ] **[TDL-02] [Tra cứu căn cứ pháp lý]** (Ưu tiên: Cao) Tra cứu quy định về hiệu lực thỏa thuận thanh toán, phạm vi thay thế thỏa thuận trước, điều kiện thực hiện nghĩa vụ thanh toán và lãi suất do các bên thỏa thuận; đối chiếu riêng với nội dung Biên bản ngày 08/03/2023. (Liên quan: LD-03, LD-05)
+- [ ] **[TDL-03] [Tra cứu căn cứ pháp lý]** (Ưu tiên: Cao) Tra cứu căn cứ, điều kiện và nghĩa vụ chứng minh đối với yêu cầu hoàn trả tiền công đã nhận, bồi thường thiệt hại, xác định thiệt hại thực tế, mối quan hệ nhân quả và trách nhiệm liên đới. (Liên quan: LD-06, LD-07, LD-08)
+- [ ] **[TDL-04] [Rà soát toàn hồ sơ]** (Ưu tiên: Cao) Rà soát toàn bộ hồ sơ gốc để xác định tài liệu chứng minh việc Open Lab thực tế thanh toán 232.870.000 đồng cho Tekup, việc nhận và hoàn trả 280.000.000 đồng cho nhà đầu tư, danh tính nhà đầu tư, tài liệu về nguồn vốn và các tài liệu kỹ thuật chứng minh mối liên hệ giữa những khoản chi phí này với sản phẩm do ông Tâm thực hiện; chỉ kết luận về phạm vi tài liệu sau khi rà soát đầy đủ. (Liên quan: LD-07, LD-08)
 
 <!-- LC_INSERT_TDL_ABOVE -->
 
