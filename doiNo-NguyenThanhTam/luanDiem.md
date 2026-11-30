@@ -1,4 +1,4 @@
-# KHUNG LUẬN CỨ BẢO VỆ: [Mã Hồ Sơ - Tên Vụ Việc]
+# KHUNG LUẬN CỨ BẢO VỆ: [Chưa có mã hồ sơ] – Tranh chấp hợp đồng gia công phần mềm WixdomPlanet (ông Nguyễn Thành Tâm – Công ty Cổ phần Open Lab)
 
 <!-- RULES_START -->
 
@@ -783,26 +783,7 @@ _(Sau khi người dùng xác nhận đã cập nhật Danh mục ở MỤC 1, A
 <!-- LC_INSERT_LD_ISSUE_4_ABOVE -->
 ```
 
-**📍 Vị trí 3b:** Thêm ngay trên dòng neo `- **[LD-02] [Chứng cứ] [Chưa chốt vai trò]** Luận điểm: Các tài liệu hiện có ghi nhận ông Tâm đã gửi đường dẫn thư mục tài liệu dự án và thực hiện một số hoạt động hỗ trợ kỹ thuật sau thời điểm ký Biên bản thỏa thuận; phạm vi và mức độ hoàn tất việc bàn giao cần được đối chiếu với nội dung tài liệu thực tế và yêu cầu của Open Lab.
-
-- **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
-- **Ý chính:**
-  - Y1: Ngày 13/03/2023, ông Tâm gửi đường dẫn thư mục Google Drive Wixdomplanet Docs, trong đó ảnh chụp thể hiện các thư mục aws, cms, frontend và tệp build.txt.
-  - Y2: Ngày 31/05/2023 – 01/06/2023, ông Tâm tiếp tục hỗ trợ thông tin Cloudflare, cấu hình DNS và gỡ MFA theo trao đổi được ghi nhận.
-- **Dữ kiện hỗ trợ:**
-  - **[Tài liệu ghi nhận]** Tin nhắn Telegram ngày 13/03/2023 thể hiện ông Tâm gửi link Google Drive Wixdomplanet Docs và tin nhắn kèm nội dung gửi các key; ảnh chụp giao diện thư mục thể hiện ba thư mục aws, cms, frontend và tệp build.txt `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]` `[ND-10, chưa xác định trang]`.
-  - **[Tài liệu ghi nhận]** Tin nhắn ngày 31/05/2023 – 01/06/2023 ghi nhận ông Tâm gửi thông tin Cloudflare, hỗ trợ kiểm tra lỗi DNS và xác nhận đã gỡ MFA `[ND-10, chưa xác định trang]` `[KHAC-01, tr.21; PDF 23]`.
-- **Dữ kiện bất lợi đối ứng:**
-  - **[Tài liệu ghi nhận]** Tài khoản Duy Anh Nguyen nhắn rằng team không chuyển giao document; trong trao đổi Zalo ngày 07/01/2024, tài khoản Thanh Tam cũng nêu việc các thành viên không bàn giao source code và tài liệu dự án `[ND-11, chưa xác định trang]` `[ND-17, PDF 27]`.
-- **Phản biện dự kiến & hướng đáp:**
-  - **[Nhận định AI]** Việc gửi đường dẫn và các ảnh chụp hỗ trợ kỹ thuật là căn cứ để đối chiếu hoạt động bàn giao, nhưng chưa tự chứng minh toàn bộ nội dung bên trong các thư mục đã được bàn giao đầy đủ; cần kiểm tra dữ liệu gốc và toàn bộ trao đổi yêu cầu bổ sung document. (Cơ sở: `[ND-10, chưa xác định trang]`, `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]`, `[ND-11, chưa xác định trang]`; Giả định ngoài hồ sơ: không có.)
-- **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: nghĩa vụ bàn giao tài liệu, mã nguồn và phối hợp sau khi chấm dứt hoặc hoàn thành công việc theo thỏa thuận gia công/dịch vụ; người dùng tự tra cứu văn bản hiện hành]
-- **Độ vững về nguồn:** [Có tài liệu hỗ trợ] ([ngày chưa rõ])
-  - Y1: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]`, `[ND-10, chưa xác định trang]`)
-  - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-10, chưa xác định trang]`, `[KHAC-01, tr.21; PDF 23]`)
-- **Việc liên quan:** [TD-20 hồ sơ]; [TD-29 hồ sơ]; [TD-30 hồ sơ]
-- **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Chứng cứ] ([ngày chưa rõ], AI đề xuất)
-- **Trạng thái:** [Đề xuất, ngày chưa rõ]` (tiểu mục 3.1):
+**📍 Vị trí 3b:** Thêm một dòng tham chiếu LD-VD2 vào tiểu mục 3.1, ngay sau tiêu đề đã được thay thế ở bước 8a (tiểu mục 3.1):
 
 ```markdown
 - **[Tham chiếu LD]** Xem LD-VD2 (3.2, tiêu đề cũ).
@@ -875,7 +856,7 @@ _(Ghi chú cuối: "Chốt vai trò không đổi trạng thái; LD-VD2 vẫn `[
 - **Vai trò của người dùng:** [Chưa có thông tin]
 - **Hướng bảo vệ của Bên đang bảo vệ:** Bảo vệ quyền và lợi ích hợp pháp của Nguyên đơn – ông Nguyễn Thành Tâm; làm rõ phạm vi công việc, vai trò Techlead và quyền kiểm soát thực tế của ông Tâm đối với sản phẩm WixdomPlanet; chứng minh nguồn gốc khoản tiền công còn thiếu 197.000.000 đồng và nội dung cam kết thanh toán tại Biên bản thỏa thuận ngày 08/03/2023; xác định tình trạng thực hiện nghĩa vụ thanh toán của Open Lab; phản bác riêng yêu cầu hoàn trả 61.263.333 đồng và yêu cầu bồi thường thiệt hại 512.870.000 đồng của Bị đơn.
 - **Luận điểm của phía đối lập:** [Chưa có thông tin]
-- \*\*Danh mục vấn đề cần chứng minh (khớp Hồ sơ MỤC 1; mỗi vấn đề tương ứng một tiểu mục 3.x ở MỤC 3; sau khi Danh mục đổi thì mỗi mục có hậu tố `(→ 3.x)` theo Vị trí 8e):
+- **Danh mục vấn đề cần chứng minh (khớp Hồ sơ MỤC 1; mỗi vấn đề tương ứng một tiểu mục 3.x ở MỤC 3; sau khi Danh mục đổi thì mỗi mục có hậu tố `(→ 3.x)` theo Vị trí 8e):**
   1. Giao kết và thực hiện thỏa thuận gia công phần mềm WixdomPlanet giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab.
   2. Hiệu lực, nội dung cam kết thanh toán 197.000.000 đồng và lãi suất 9,4%/năm tại Biên bản thỏa thuận ngày 08/03/2023.
   3. Nghĩa vụ thanh toán, vi phạm nghĩa vụ và cách tính tiền nợ gốc, tiền lãi phát sinh của Công ty Cổ phần Open Lab.
@@ -942,7 +923,7 @@ _(Chức năng: mỗi luận điểm một thẻ, đặt ở vấn đề chính;
   - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
   - **Ý chính:**
     - Y1: Theo lời trình bày của ông Tâm, ông được thuê làm Techlead, chủ yếu tham vấn, định hướng kỹ thuật và trực tiếp lập trình một số tính năng, không tự quyết định cuối cùng toàn bộ hướng phát triển sản phẩm.
-    - Y2: Các trao đổi được ghi nhận thể hiện ông Nguyễn Duy Anh trực tiếp giao nhiệm vụ cho nhóm phát triển, phân công tiếp tục làm Web và tổ chức đội khác phát triển Mobile.
+    - Y2: Các trao đổi được ghi nhận thể hiện ông Nguyễn Duy Anh đề nghị nhóm ông Tâm tiếp tục làm phần Web và nhờ các thành viên hỗ trợ một team khác code ứng dụng Mobile. [Đã đính chính: thu hẹp nội dung theo đúng phạm vi tài liệu dẫn]
     - Y3: Ảnh chụp lịch sử GitHub ghi nhận một số hoạt động commit trên các repository WixdomPlanet nhưng chưa thể hiện đầy đủ lịch sử và chưa xác định toàn bộ danh tính tài khoản.
   - **Dữ kiện hỗ trợ:**
     - **[Lời trình bày]** Ông Tâm trình bày về vai trò Techlead, phạm vi quyết định và quy trình giao việc, kiểm tra của ông Duy Anh cùng các co-founder `[Người dùng cung cấp, 16/11/2026]`.
@@ -960,6 +941,28 @@ _(Chức năng: mỗi luận điểm một thẻ, đặt ở vấn đề chính;
   - **Việc liên quan:** [TD-17 hồ sơ]; [TD-18 hồ sơ]; [TD-31 hồ sơ]
   - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Sự kiện/Hành vi] ([ngày chưa rõ], AI đề xuất)
   - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+
+- **[LD-02] [Chứng cứ] [Chưa chốt vai trò]** Luận điểm: Các tài liệu hiện có ghi nhận ông Tâm đã gửi đường dẫn thư mục tài liệu dự án và thực hiện một số hoạt động hỗ trợ kỹ thuật sau thời điểm ký Biên bản thỏa thuận; phạm vi và mức độ hoàn tất việc bàn giao cần được đối chiếu với nội dung tài liệu thực tế và yêu cầu của Open Lab.
+  - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
+  - **Ý chính:**
+    - Y1: Ngày 13/03/2023, ông Tâm gửi đường dẫn thư mục Google Drive Wixdomplanet Docs, trong đó ảnh chụp thể hiện các thư mục aws, cms, frontend và tệp build.txt.
+    - Y2: Ngày 31/05/2023 – 01/06/2023, ông Tâm tiếp tục hỗ trợ thông tin Cloudflare, cấu hình DNS và gỡ MFA theo trao đổi được ghi nhận.
+  - **Dữ kiện hỗ trợ:**
+    - **[Tài liệu ghi nhận]** Tin nhắn Telegram ngày 13/03/2023 thể hiện ông Tâm gửi link Google Drive Wixdomplanet Docs và tin nhắn kèm nội dung gửi các key; ảnh chụp giao diện thư mục thể hiện ba thư mục aws, cms, frontend và tệp build.txt `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]` `[ND-10, chưa xác định trang]`.
+    - **[Tài liệu ghi nhận]** Tin nhắn ngày 31/05/2023 – 01/06/2023 ghi nhận ông Tâm gửi thông tin Cloudflare, hỗ trợ kiểm tra lỗi DNS và xác nhận đã gỡ MFA `[ND-10, chưa xác định trang]` `[KHAC-01, tr.21; PDF 23]`.
+  - **Dữ kiện bất lợi đối ứng:**
+    - **[Tài liệu ghi nhận]** Tài khoản Duy Anh Nguyen nhắn rằng team không chuyển giao document; trong trao đổi Zalo ngày 07/01/2024, tài khoản Thanh Tam cũng nêu việc các thành viên không bàn giao source code và tài liệu dự án `[ND-11, chưa xác định trang]` `[ND-17, PDF 27]`.
+  - **Phản biện dự kiến & hướng đáp:**
+    - **[Nhận định AI]** Việc gửi đường dẫn và các ảnh chụp hỗ trợ kỹ thuật là căn cứ để đối chiếu hoạt động bàn giao, nhưng chưa tự chứng minh toàn bộ nội dung bên trong các thư mục đã được bàn giao đầy đủ; cần kiểm tra dữ liệu gốc và toàn bộ trao đổi yêu cầu bổ sung document. (Cơ sở: `[ND-10, chưa xác định trang]`, `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]`, `[ND-11, chưa xác định trang]`; Giả định ngoài hồ sơ: không có.)
+  - **Căn cứ pháp lý:** [Chưa có – chủ đề cần tra cứu: nghĩa vụ bàn giao tài liệu, mã nguồn và phối hợp sau khi chấm dứt hoặc hoàn thành công việc theo thỏa thuận gia công/dịch vụ; người dùng tự tra cứu văn bản hiện hành]
+  - **Độ vững về nguồn:** [Có tài liệu hỗ trợ] ([ngày chưa rõ])
+    - Y1: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[KHAC-01, tr.21, 23-25; PDF 23, 25-27]`, `[ND-10, chưa xác định trang]`)
+    - Y2: [Có tài liệu hỗ trợ] ([ngày chưa rõ]; `[ND-10, chưa xác định trang]`, `[KHAC-01, tr.21; PDF 23]`)
+  - **Việc liên quan:** [TD-20 hồ sơ]; [TD-29 hồ sơ]; [TD-30 hồ sơ]
+  - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Chứng cứ] ([ngày chưa rõ], AI đề xuất)
+  - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+
+<!-- LC_INSERT_LD_ISSUE_1_ABOVE -->
 
 ### 3.2. Vấn đề 2: Hiệu lực, nội dung cam kết thanh toán 197.000.000 đồng và lãi suất 9,4%/năm tại Biên bản thỏa thuận ngày 08/03/2023
 
@@ -993,7 +996,7 @@ _(Chức năng: mỗi luận điểm một thẻ, đặt ở vấn đề chính;
     - **[Lời trình bày]** Ông Tâm xác định tổng tiền công còn thiếu gồm 72.000.000 đồng của tháng 04–07/2022, 100.000.000 đồng của tháng 08–11/2022 và 25.000.000 đồng tháng 01/2023, tổng cộng 197.000.000 đồng `[Người dùng cung cấp, 16/11/2026]`.
     - **[Tài liệu ghi nhận]** Email ngày 28/08/2022 ghi nhận mức tiền công 25.000.000 đồng/tháng, trong đó 18.000.000 đồng được trả bằng Token đối với các tháng 04–07/2022; email ngày 02/09/2022 tiếp tục xác nhận số lượng Token gồm phần retroactive các tháng 04–07 và ba tháng 08–10/2022 `[ND-04, chưa xác định trang]` `[ND-05, chưa xác định trang]`.
     - **[Tài liệu ghi nhận]** Tin nhắn ngày 09/02/2023 của A Duy Anh ghi nhận trường hợp ông Tâm có một khoản hỗ trợ tiền mặt, phần còn lại quy đổi Token; đồng thời nêu lựa chọn 100% Token hoặc 100% tiền mặt `[ND-09, chưa xác định trang]`.
-    - **[Tài liệu ghi nhận]** Bảng tính Phu_luc_A_tam thể hiện tỷ lệ Token theo các tháng 04–07/2022 và 08–11/2022, đồng thời ghi tổng giá trị tiền lương 197.000.000 đồng `[2-Tap-bang-chung.pdf, PDF 5]`.
+    - **[Tài liệu ghi nhận]** Ảnh chụp bảng tính Phu_luc_A_tam trong Vi bằng thể hiện các khoản tiền công, tổng tiền mặt nhận được 197.000.000 đồng và phần tính lãi giả định `[KHAC-01, tr.8; PDF 10]`. [Đã đính chính: chuẩn hóa dẫn nguồn theo mã tài liệu trong Hồ sơ]
     - **[⚠️ CẢNH BÁO TÀI LIỆU]** Ảnh chụp bảng tính Phu_luc_A_tam tại Vi bằng thể hiện số tiền và phần tính lãi giả định, nhưng vẫn cần đối chiếu tệp Google Sheets gốc `[KHAC-01, tr.8; PDF 10]`.
   - **Dữ kiện bất lợi đối ứng:**
     - **[Lời trình bày]** Open Lab cho rằng ông Tâm chuyển sang Token từ tháng 09–12/2022, đã xác nhận nhận Token qua email ngày 20/02/2023; Công văn số 2006 lại trình bày ông Tâm đề nghị chuyển tiền công sang cổ phần từ tháng 10/2022 `[BD-02, tr.1-2; PDF 4-5]` `[BD-01, tr.2; PDF 2]`.
