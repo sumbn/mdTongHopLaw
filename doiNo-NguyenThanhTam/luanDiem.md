@@ -924,8 +924,6 @@ _(Chức năng: mỗi luận điểm một thẻ, đặt ở vấn đề chính;
 
 ### 3.T. Luận điểm xuyên suốt: thủ tục tố tụng & tính hợp pháp, xác thực của chứng cứ
 
-<!-- LC_INSERT_LD_PROCEDURE_ABOVE -->
-
 - **[LD-09] [Chứng cứ] [Chưa chốt vai trò]** Luận điểm: Việc xử lý yêu cầu trưng cầu giám định, triệu tập người làm chứng và kết quả phiên hòa giải ngày 16/11/2026 cần được xác định từ tài liệu tố tụng chính thức trước khi đánh giá tình trạng giải quyết vụ án; không đồng nhất đề nghị của Bị đơn với quyết định đã được Tòa án chấp nhận hoặc thực hiện.
   - **Nguồn ý chính:** [AI đề xuất từ hồ sơ]
   - **Ý chính:**
@@ -948,6 +946,8 @@ _(Chức năng: mỗi luận điểm một thẻ, đặt ở vấn đề chính;
   - **Việc liên quan:** [TD-13 hồ sơ]; [TD-32 hồ sơ]
   - **Lịch sử vai trò / loại:** Ban đầu: [Chưa chốt vai trò], [Chứng cứ] ([ngày chưa rõ], AI đề xuất)
   - **Trạng thái:** [Đề xuất, ngày chưa rõ]
+
+  <!-- LC_INSERT_LD_PROCEDURE_ABOVE -->
 
 ### 3.1. Vấn đề 1: Giao kết và thực hiện thỏa thuận gia công phần mềm WixdomPlanet giữa ông Nguyễn Thành Tâm và Công ty Cổ phần Open Lab
 
